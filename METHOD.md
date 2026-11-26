@@ -18,7 +18,7 @@
 | bbc | https://www.bbc.com/news | no |
 | reddit | https://www.reddit.com/r/technology/ | no |
 | youtube | https://www.youtube.com/watch?v=jNQXAC9IVRw | no |
-| chatgpt | https://chatgpt.com/ | yes |
+| chatgpt | https://chatgpt.com/ | not counted (logged-out page) |
 
 ## Timing
 40 seconds after pressing Enter, then a screenshot. A page still loading at 40 s counts as not loaded.
