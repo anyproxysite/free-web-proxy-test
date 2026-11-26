@@ -30,6 +30,8 @@ What the failures looked like:
 
 Five of the ten sites (Stack Overflow, LeetCode, Infinite Craft, NixOS Wiki, 4chan) sit behind Cloudflare's bot check. That check is where most free web proxies stop.
 
+Between monthly runs, AnyProxy's own live status (region uptime, whether popular sites are working right now, recent fixes) is at [status.anyproxy.site](https://status.anyproxy.site).
+
 ## Method
 
 See [METHOD.md](METHOD.md). Short version: one headed Chromium per proxy, fresh profile, each site typed into the proxy's own URL box, 40 seconds, screenshot. Every cell is then checked by a person against its screenshot. Automatic guesses are kept in `raw.json` but are not used for the table.
