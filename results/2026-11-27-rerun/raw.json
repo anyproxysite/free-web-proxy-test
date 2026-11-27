@@ -1,0 +1,632 @@
+[
+  {
+    "proxy": "anyproxy",
+    "site": "stackoverflow",
+    "url": "https://stackoverflow.com/questions",
+    "at": "2026-11-27T04:43:11.737Z",
+    "finalUrl": "https://sg.anyproxy.site/r/aHR0cHM6Ly9zdGFja292ZXJmbG93LmNvbS9xdWVzdGlvbnM?sid=7ee7172026224c29afbe5d9b60815e21&bid=015c080a665a4fe3bcb9bfe24ad2f635#https://stackoverflow.com/questions",
+    "snippet": "Newest Questions - Stack Overflow\n\n---\nNewest Questions - Stack Overflow\nSkip to main content\nAbout\nProducts\nStack Internal\nSearch supports filters by tag, author, exact phrase, answer count, score, or accepted status.\nLog in\nSign up\nHome\nQuestions\nAI Assist\nTags\nStack Overflow for Agents\nChallenges\nChat\nArticles\nUsers\nCompanies\nDeveloper Story\nCOLLECTIVES\n\nCommunities for your favorite technologies. Explore all Collectives\n\nSTACK INTERNAL\n\nTurn scattered docs and code into trusted AI context. Explore the new Stack Internal platform.\n\nCreate a workspace\nNewest Questions\nAsk Question\n24,134,866",
+    "auto": "loads"
+  },
+  {
+    "proxy": "anyproxy",
+    "site": "leetcode",
+    "url": "https://leetcode.com/problemset/",
+    "at": "2026-11-27T04:44:00.635Z",
+    "finalUrl": "https://sg.anyproxy.site/_o/aHR0cHM6Ly9sZWV0Y29kZS5jb20/?sid=7ee7172026224c29afbe5d9b60815e21",
+    "snippet": "LeetCode - The World's Leading Programming Learning Platform\n\n---\nLeetCode - The World's Leading Programming Learning Platform\nProblems\nContest\nDiscuss\nInterview\nStore\nRegister\nor\nLog in\nPremium\n4D 03:15:13\nin 2 days\nJoin our next Contest Weekly Contest 530\na day ago\nLeetCode posted See What's Rising in Company Lists. Rise With It. 📈\n\nYour company lists just leveled up. Now it's your turn. Every company list now refreshes daily, so you always know what's moving.\n📈 Trending Companies The orange ↗...\n\n11 days ago\nLeetCode posted 🚀 Project Challenge: Can You Build a Product from Scratch?\n\nAI c",
+    "auto": "loads"
+  },
+  {
+    "proxy": "anyproxy",
+    "site": "infinitecraft",
+    "url": "https://neal.fun/infinite-craft/",
+    "at": "2026-11-27T04:44:45.922Z",
+    "finalUrl": "https://sg.anyproxy.site/_o/aHR0cHM6Ly9uZWFsLmZ1bg/infinite-craft/?sid=7ee7172026224c29afbe5d9b60815e21",
+    "snippet": "Infinite Craft\n\n---\nInfinite Craft\nItems 4\n💧 Water\n🔥 Fire\n🌬️ Wind\n🌍 Earth\n Drag elements to craft\nDiscoveries\nTime\n🛍️\nDAILY CHALLENGE\nCan you craft Black Friday?\n1,066 people completed\n Menu\n \n---\n\n\n---\nChecking your Browser…\n\n---\n\n\n---\n\n/*__ap_globals_fallback__*/(function(){var g=typeof globalThis!==\"undefined\"?globalThis:(typeof self!==\"undefined\"?self:(typeof window!==\"undefined\"?window:null));if(!g)return;var loc=g.location||{href:\"\",hostname:\"\",origin:\"\"};function def(n,v){if(n in g)return;try{Object.defineProperty(g,n,{configurable:true,enumerable:false,value:v,writable:true});}cat",
+    "auto": "loads"
+  },
+  {
+    "proxy": "anyproxy",
+    "site": "nixoswiki",
+    "url": "https://nixos.wiki/",
+    "at": "2026-11-27T04:45:30.719Z",
+    "finalUrl": "https://sg.anyproxy.site/r/aHR0cHM6Ly9uaXhvcy53aWtpLw?sid=7ee7172026224c29afbe5d9b60815e21&bid=56960814d3344d9880e755038b94078b#https://nixos.wiki/",
+    "snippet": "NixOS Wiki\n\n---\nNixOS Wiki\nNixOS Wiki\nEcosystem\nResources\nCommunity\nWiki\nLog in\n\n\n\n\nNixOS Wiki\n\nWelcome to the unofficial user's wiki\n\nThis wiki is user-maintained. Take a look at the about page for more information.\n\n Getting started\n\nTake your first steps with Nix on nix.dev.\n\nNewcomers are encouraged to read the Nix Ecosystem and Resources overview articles to get a comprehensive orientation. For more specific introductions, see:\n\nNix Package Manager\nNix Language\nNixpkgs\nNixOS\nHydra\nNixOps\nApplications - Extended Nix Ecosystem\n\n Setting up NixOS\nOn desktop, with NixOS as a desktop\nOn ARM, w",
+    "auto": "loads"
+  },
+  {
+    "proxy": "anyproxy",
+    "site": "4chan",
+    "url": "https://www.4chan.org/",
+    "at": "2026-11-27T04:46:15.646Z",
+    "finalUrl": "https://sg.anyproxy.site/_o/aHR0cHM6Ly80Y2hhbi5vcmc/?sid=7ee7172026224c29afbe5d9b60815e21#https://4chan.org/",
+    "snippet": "4chan\n\n---\n4chan\nWhat is 4chan?\n\n4chan is a simple image-based bulletin board where anyone can post comments and share images. There are boards dedicated to a variety of topics, from Japanese animation and culture to videogames, music, and photography. Users do not need to register an account before participating in the community. Feel free to click on a board below that interests you and jump right in!\n\n\n\n\nBe sure to familiarize yourself with the Rules before posting, and read the FAQ if you wish to learn more about how to use the site.\n\nBoards\nfilter ▼\nJapanese Culture\nAnime & Manga\nAnime/Cu",
+    "auto": "loads"
+  },
+  {
+    "proxy": "anyproxy",
+    "site": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Proxy_server",
+    "at": "2026-11-27T04:47:04.537Z",
+    "finalUrl": "https://sg.anyproxy.site/r/aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUHJveHlfc2VydmVy?sid=7ee7172026224c29afbe5d9b60815e21&bid=9a79c47e92fb4f8bbca673626ba4b951#https://en.wikipedia.org/wiki/Proxy_server",
+    "snippet": "Proxy server - Wikipedia\n\n---\nProxy server - Wikipedia\nJump to content\nMain menu\nSearch\nDonate\nCreate account\nLog in\nContents hide\n(Top)\nTypes\nToggle Types subsection\nUses\nToggle Uses subsection\nImplementations of proxies\nToggle Implementations of proxies subsection\nSee also\nReferences\nExternal links\nProxy server\n57 languages\nArticle\nTalk\nRead\nEdit\nView history\nSave\nTools\nAppearance hide\nText\nSmall\nStandard\nLarge\nWidth\nStandard\nWide\nColor\nAutomatic\nLight\nDark\nFrom Wikipedia, the free encyclopedia\nFor Wikipedia's policy on editing from open proxies, see Wikipedia:Open proxies.\nFor other uses, s",
+    "auto": "loads"
+  },
+  {
+    "proxy": "anyproxy",
+    "site": "bbc",
+    "url": "https://www.bbc.com/news",
+    "at": "2026-11-27T04:47:49.032Z",
+    "finalUrl": "https://sg.anyproxy.site/_o/aHR0cHM6Ly93d3cuYmJjLmNvbQ/?sid=7ee7172026224c29afbe5d9b60815e21",
+    "snippet": "BBC Home | Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio\n\n---\nBBC Home | Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio\nSkip to content\nADVERTISEMENT\nRegister\nSign In\nHome\nNews\nSport\nBusiness\nTechnology\nHealth\nCulture\nArts\nTravel\nEarth\nAudio\nVideo\nLive\nUS too focused on Middle East and not pushing Russia hard enough, Zelensky tells BBC\n\nUkraine's president voices frustration with US and says it is \"strange\" Trump has described Vladimir Putin as a friend.\n\n6 hrs ago\nEurope\nZele",
+    "auto": "unclear"
+  },
+  {
+    "proxy": "anyproxy",
+    "site": "reddit",
+    "url": "https://www.reddit.com/r/technology/",
+    "at": "2026-11-27T04:48:33.525Z",
+    "finalUrl": "https://sg.anyproxy.site/_o/aHR0cHM6Ly93d3cucmVkZGl0LmNvbQ/r/technology/?rdt=46535&sid=7ee7172026224c29afbe5d9b60815e21#https://www.reddit.com/r/technology/?rdt=46535",
+    "snippet": "/r/Technology\n\n---\n/r/Technology\nSkip to main content\n/r/Technology\nSign Up\nLog In\nExpand user menu\nr/technology\nCreate Post\nThe US Government Is Under AI Cyberattack\nu/Just-Grocery-2229\n•\n10 hr. ago\nThe US Government Is Under AI Cyberattack\nADBLOCK WARNING\nhttps://www.forbes.com/sites/the-wiretap/2026/11/25/us-government-under-ai-cyberattack\nAdvertisement: $0 commission fees, 24/5 US trading & IPO Queueing. Get more out of your trades with Syfe Brokerage.\nu/Syfe_SG\n•\nAd\n$0 commission fees, 24/5 US trading & IPO Queueing. Get more out of your trades with Syfe Brokerage.\nsyfe.com\nSign Up\nRIP Cy",
+    "auto": "loads"
+  },
+  {
+    "proxy": "anyproxy",
+    "site": "youtube",
+    "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+    "at": "2026-11-27T04:49:18.120Z",
+    "finalUrl": "https://sg.anyproxy.site/_o/aHR0cHM6Ly93d3cueW91dHViZS5jb20/watch?v=jNQXAC9IVRw&sid=7ee7172026224c29afbe5d9b60815e21",
+    "snippet": "Me at the zoo - YouTube\nSG\nSkip navigation\nSign in\n0:19 / 0:19\nMe at the zoo\njawed\n6.74m subscribers\nSubscribe\n20m\n449m views  21 yr ago  SAN DIEGO ZOO\nMicroplastics are accumulating in human brains at an alarming rate\n   • Microplastics are accumulating in human br...  \n …\nmore\n\n10,642,586 Comments\nSort by\nAdd a comment…\nPinned by @jawed\n@SanDiegoZoo\n6 years ago\nWe're so honored that the first ever YouTube video was filmed here!\n4.8m\n985 replies\n@kobwmoose\n11 years ago\nFirst word on Youtube ever:\nAlright\n116k\nReply\n908 replies\n@DaquanWiltshire1\n7 years ago\nThis started it all...... bruh \n251k",
+    "auto": "loads"
+  },
+  {
+    "proxy": "anyproxy",
+    "site": "chatgpt",
+    "url": "https://chatgpt.com/",
+    "at": "2026-11-27T04:50:07.731Z",
+    "finalUrl": "https://sg.anyproxy.site/_o/aHR0cHM6Ly9jaGF0Z3B0LmNvbQ/?sid=7ee7172026224c29afbe5d9b60815e21",
+    "snippet": "ChatGPT: Chat, Work, Create & Code with AI\nLog in\nSign up for free\nNew chat\nImages\nPlugins\nSee plans and pricing\nHelp\nDeep research\nSettings\nGet responses tailored to you\n\nLog in to get answers based on saved chats, plus create images and upload files.\n\nLog in\nWhere should we begin?\nWhat can ChatGPT do?\nChat with ChatGPT\n\nChatGPT is AI. By using it, you agree to our Terms & Privacy Policy. Chats may be reviewed and used to improve our AI models. Learn more",
+    "auto": "loads"
+  },
+  {
+    "proxy": "croxyproxy",
+    "site": "stackoverflow",
+    "url": "https://stackoverflow.com/questions",
+    "at": "2026-11-27T04:43:11.727Z",
+    "finalUrl": "https://51.159.107.232/questions?__cpo=aHR0cHM6Ly9zdGFja292ZXJmbG93LmNvbQ",
+    "snippet": "Just a moment...\nstackoverflow.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nUnable to connect to the website\n\nThis error may be caused by a problem with stackoverflow.com, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provid",
+    "auto": "fail"
+  },
+  {
+    "proxy": "croxyproxy",
+    "site": "leetcode",
+    "url": "https://leetcode.com/problemset/",
+    "at": "2026-11-27T04:43:56.739Z",
+    "finalUrl": "https://95.214.54.14/problemset/?__cpo=aHR0cHM6Ly9sZWV0Y29kZS5jb20",
+    "snippet": "Just a moment...\nleetcode.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nUnable to connect to the website\n\nThis error may be caused by a problem with leetcode.com, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them wit",
+    "auto": "fail"
+  },
+  {
+    "proxy": "croxyproxy",
+    "site": "infinitecraft",
+    "url": "https://neal.fun/infinite-craft/",
+    "at": "2026-11-27T04:44:41.249Z",
+    "finalUrl": "https://151.115.90.223/infinite-craft/?__cpo=aHR0cHM6Ly9uZWFsLmZ1bg",
+    "snippet": "Just a moment...\nneal.fun\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nUnable to connect to the website\n\nThis error may be caused by a problem with neal.fun, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them with a desc",
+    "auto": "fail"
+  },
+  {
+    "proxy": "croxyproxy",
+    "site": "nixoswiki",
+    "url": "https://nixos.wiki/",
+    "at": "2026-11-27T04:45:25.586Z",
+    "finalUrl": "https://208.87.241.149/?__cpo=aHR0cHM6Ly9uaXhvcy53aWtp",
+    "snippet": "Just a moment...\nnixos.wiki\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nUnable to connect to the website\n\nThis error may be caused by a problem with nixos.wiki, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them with a ",
+    "auto": "fail"
+  },
+  {
+    "proxy": "croxyproxy",
+    "site": "4chan",
+    "url": "https://www.4chan.org/",
+    "at": "2026-11-27T04:46:10.253Z",
+    "finalUrl": "https://108.181.2.202/?__cpo=aHR0cHM6Ly80Y2hhbi5vcmc",
+    "snippet": "Just a moment...\nChecking if the site connection is secure…\n\nUnable to connect to the website\n\nThis error may be caused by a problem with 4chan.org, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them with a description of this error and the exact website address you have encountered this error on.\n\nHow to find a website’s support details:\n\nIf you ca",
+    "auto": "fail"
+  },
+  {
+    "proxy": "croxyproxy",
+    "site": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Proxy_server",
+    "at": "2026-11-27T04:47:00.587Z",
+    "finalUrl": "https://208.87.242.233/wiki/Proxy_server?__cpo=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3Jn",
+    "snippet": "Proxy server - Wikipedia\nJump to content\nMain menu\nSearch\nDonate\nCreate account\nLog in\n The internet is changing.\nNovember 27: An important update for readers in the United States.\n\nThank you for visiting Wikipedia this Friday, November 27. This year, Wikipedia has seen fewer visitors and fewer new readers, so your visit today means a lot. You only had a small chance of seeing our message. We don't take your attention for granted, but today we're asking you to donate if you can.\n\nLike public libraries and food banks, we exist to serve everyone, not profit from your attention. That's why we don",
+    "auto": "loads"
+  },
+  {
+    "proxy": "croxyproxy",
+    "site": "bbc",
+    "url": "https://www.bbc.com/news",
+    "at": "2026-11-27T04:47:45.151Z",
+    "finalUrl": "https://95.214.55.66/news?__cpo=aHR0cHM6Ly93d3cuYmJjLmNvbQ",
+    "snippet": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world\nSkip to content\nRegister\nSign In\nHome\nNews\nSport\nBusiness\nTechnology\nHealth\nCulture\nArts\nTravel\nEarth\nAudio\nVideo\nLive\nUS & Canada\nUK\nAfrica\nAsia\nAustralia\nEurope\nLatin America\nMiddle East\nIn Pictures\nBBC InDepth\nBBC Verify\nUS too focused on Middle East and not pushing Russia hard enough, Zelensky tells BBC\n\nUkraine's president voices frustration with US and says it is \"strange\" Trump has described Vladimir Putin as a friend.\n\n6 hrs ago\nEurope\nZelensky questions 'strange' Trump-Putin friendship in BBC",
+    "auto": "loads"
+  },
+  {
+    "proxy": "croxyproxy",
+    "site": "reddit",
+    "url": "https://www.reddit.com/r/technology/",
+    "at": "2026-11-27T04:48:29.555Z",
+    "finalUrl": "https://108.181.11.173/r/technology/?__cpo=aHR0cHM6Ly93d3cucmVkZGl0LmNvbQ",
+    "snippet": "\nYou've been blocked by network security.\nTo continue, log in to your Reddit account or use your developer token\n\nIf you think you've been blocked by mistake, file a ticket below and we'll look into it.\nLog in\nFile a ticket",
+    "auto": "unclear"
+  },
+  {
+    "proxy": "croxyproxy",
+    "site": "youtube",
+    "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+    "at": "2026-11-27T04:49:14.028Z",
+    "finalUrl": "https://195.3.222.40/watch?v=jNQXAC9IVRw&__cpo=aHR0cHM6Ly93d3cueW91dHViZS5jb20",
+    "snippet": "Me at the zoo - YouTube\nPL\nSkip navigation\nSign in\nMe at the zoo\njawed\n6.74m subscribers\nSubscribe\n20m\n449m views  21 yr ago  SAN DIEGO ZOO\nMicroplastics are accumulating in human brains at an alarming rate\n   • Microplastics are accumulating in human br...  \n …\nmore\n\n10,642,586 Comments\nSort by\nAdd a comment…\nPinned by @jawed\n@SanDiegoZoo\n6 years ago\nWe're so honored that the first ever YouTube video was filmed here!\n4.8m\n985 replies\n@DaquanWiltshire1\n7 years ago\nThis started it all...... bruh \n251k\nReply\n778 replies\n@Jeff-th5ob\n6 years ago\nThis guys is the only person who has the rights to s",
+    "auto": "loads"
+  },
+  {
+    "proxy": "croxyproxy",
+    "site": "chatgpt",
+    "url": "https://chatgpt.com/",
+    "at": "2026-11-27T04:49:59.349Z",
+    "finalUrl": "https://195.3.223.164/?__cpo=aHR0cHM6Ly9jaGF0Z3B0LmNvbQ",
+    "snippet": "ChatGPT: Chat, Work, Create & Code with AI\nLog in\nSign up for free\nNew chat\nImages\nPlugins\nSee plans and pricing\nHelp\nDeep research\nSettings\nGet responses tailored to you\n\nLog in to get answers based on saved chats, plus create images and upload files.\n\nLog in\nWhere should we begin?\nWhat should I try first?\nChat with ChatGPT\n\nChatGPT is AI. By using it, you agree to our Terms & Privacy Policy. Chats may be reviewed and used to improve our AI models. Learn more\n\nWe use cookies\n\nCookies help this site function, measure usage, and support marketing. Manage your cookie preferences anytime. Learn m",
+    "auto": "loads"
+  },
+  {
+    "proxy": "blockaway",
+    "site": "stackoverflow",
+    "url": "https://stackoverflow.com/questions",
+    "at": "2026-11-27T04:43:11.730Z",
+    "finalUrl": "https://95.214.53.33/questions?__cpo=aHR0cHM6Ly9zdGFja292ZXJmbG93LmNvbQ",
+    "snippet": "Just a moment...\nstackoverflow.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nUnable to connect to the website\n\nThis error may be caused by a problem with stackoverflow.com, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provid",
+    "auto": "fail"
+  },
+  {
+    "proxy": "blockaway",
+    "site": "leetcode",
+    "url": "https://leetcode.com/problemset/",
+    "at": "2026-11-27T04:43:57.776Z",
+    "finalUrl": "https://208.87.242.125/problemset/?__cpo=aHR0cHM6Ly9sZWV0Y29kZS5jb20",
+    "snippet": "Just a moment...\nleetcode.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nUnable to connect to the website\n\nThis error may be caused by a problem with leetcode.com, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them wit",
+    "auto": "fail"
+  },
+  {
+    "proxy": "blockaway",
+    "site": "infinitecraft",
+    "url": "https://neal.fun/infinite-craft/",
+    "at": "2026-11-27T04:44:43.152Z",
+    "finalUrl": "https://108.181.43.67/infinite-craft/?__cpo=aHR0cHM6Ly9uZWFsLmZ1bg",
+    "snippet": "Just a moment...\nneal.fun\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nUnable to connect to the website\n\nThis error may be caused by a problem with neal.fun, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them with a desc",
+    "auto": "fail"
+  },
+  {
+    "proxy": "blockaway",
+    "site": "nixoswiki",
+    "url": "https://nixos.wiki/",
+    "at": "2026-11-27T04:45:27.841Z",
+    "finalUrl": "https://62.210.102.85/?__cpo=aHR0cHM6Ly9uaXhvcy53aWtp",
+    "snippet": "Just a moment...\nnixos.wiki\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nUnable to connect to the website\n\nThis error may be caused by a problem with nixos.wiki, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them with a ",
+    "auto": "fail"
+  },
+  {
+    "proxy": "blockaway",
+    "site": "4chan",
+    "url": "https://www.4chan.org/",
+    "at": "2026-11-27T04:46:12.658Z",
+    "finalUrl": "https://108.181.11.39/?__cpo=aHR0cHM6Ly80Y2hhbi5vcmc",
+    "snippet": "Just a moment...\nChecking if the site connection is secure…\n\nUnable to connect to the website\n\nThis error may be caused by a problem with 4chan.org, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them with a description of this error and the exact website address you have encountered this error on.\n\nHow to find a website’s support details:\n\nIf you ca",
+    "auto": "fail"
+  },
+  {
+    "proxy": "blockaway",
+    "site": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Proxy_server",
+    "at": "2026-11-27T04:47:00.765Z",
+    "finalUrl": "https://108.181.5.31/wiki/Proxy_server?__cpo=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3Jn",
+    "snippet": "Proxy server - Wikipedia\nJump to content\nMain menu\nSearch\nDonate\nCreate account\nLog in\nContents hide\n(Top)\nTypes\nToggle Types subsection\nUses\nToggle Uses subsection\nImplementations of proxies\nToggle Implementations of proxies subsection\nSee also\nReferences\nExternal links\nProxy server\n57 languages\nArticle\nTalk\nRead\nEdit\nView history\nSave\nTools\nAppearance hide\nText\nSmall\nStandard\nLarge\nWidth\nStandard\nWide\nColor\nAutomatic\nLight\nDark\nFrom Wikipedia, the free encyclopedia\nFor Wikipedia's policy on editing from open proxies, see Wikipedia:Open proxies.\nFor other uses, see Proxy (disambiguation).\n\t\nT",
+    "auto": "loads"
+  },
+  {
+    "proxy": "blockaway",
+    "site": "bbc",
+    "url": "https://www.bbc.com/news",
+    "at": "2026-11-27T04:47:45.336Z",
+    "finalUrl": "https://108.181.11.173/news?__cpo=aHR0cHM6Ly93d3cuYmJjLmNvbQ",
+    "snippet": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world\nSkip to content\nWatch Live\nSubscribe\nSign In\nHome\nNews\nSport\nBusiness\nTechnology\nHealth\nCulture\nArts\nTravel\nEarth\nAudio\nVideo\nLive\nDocumentaries\nUS & Canada\nUK\nAfrica\nAsia\nAustralia\nEurope\nLatin America\nMiddle East\nIn Pictures\nBBC InDepth\nBBC Verify\nUS too focused on Middle East and not pushing Russia hard enough, Zelensky tells BBC\n\nUkraine's president voices frustration with US and says it is \"strange\" Trump has described Vladimir Putin as a friend.\n\n6 hrs ago\nEurope\nZelensky questions 'strange' Tru",
+    "auto": "loads"
+  },
+  {
+    "proxy": "blockaway",
+    "site": "reddit",
+    "url": "https://www.reddit.com/r/technology/",
+    "at": "2026-11-27T04:48:30.221Z",
+    "finalUrl": "https://108.181.3.54/r/technology/?__cpo=aHR0cHM6Ly93d3cucmVkZGl0LmNvbQ",
+    "snippet": "\nYou've been blocked by network security.\nTo continue, log in to your Reddit account or use your developer token\n\nIf you think you've been blocked by mistake, file a ticket below and we'll look into it.\nLog in\nFile a ticket",
+    "auto": "unclear"
+  },
+  {
+    "proxy": "blockaway",
+    "site": "youtube",
+    "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+    "at": "2026-11-27T04:49:14.696Z",
+    "finalUrl": "https://185.16.39.144/watch?v=jNQXAC9IVRw&__cpo=aHR0cHM6Ly93d3cueW91dHViZS5jb20",
+    "snippet": "Me at the zoo - YouTube\nPL\nSkip navigation\nSign in\nMe at the zoo\njawed\n6.74m subscribers\nSubscribe\n20m\n449m views  21 yr ago  SAN DIEGO ZOO\nMicroplastics are accumulating in human brains at an alarming rate\n   • Microplastics are accumulating in human br...  \n …\nmore\n\n10,642,586 Comments\nSort by\nAdd a comment…\nPinned by @jawed\n@SanDiegoZoo\n6 years ago\nWe're so honored that the first ever YouTube video was filmed here!\n4.8m\n985 replies\n@kobwmoose\n11 years ago\nFirst word on Youtube ever:\nAlright\n116k\nReply\n908 replies\n@DaquanWiltshire1\n7 years ago\nThis started it all...... bruh \n251k\nReply\n778 r",
+    "auto": "loads"
+  },
+  {
+    "proxy": "blockaway",
+    "site": "chatgpt",
+    "url": "https://chatgpt.com/",
+    "at": "2026-11-27T04:49:59.655Z",
+    "finalUrl": "https://51.158.204.82/?__cpo=aHR0cHM6Ly9jaGF0Z3B0LmNvbQ",
+    "snippet": "ChatGPT: Chat, Work, Create & Code with AI\nLog in\nSign up for free\nNew chat\nImages\nPlugins\nSee plans and pricing\nHelp\nDeep research\nSettings\nGet responses tailored to you\n\nLog in to get answers based on saved chats, plus create images and upload files.\n\nLog in\nWhere should we begin?\nWhat should I try first?\nChat with ChatGPT\n\nChatGPT is AI. By using it, you agree to our Terms & Privacy Policy. Chats may be reviewed and used to improve our AI models. Learn more\n\nWe use cookies\n\nCookies help this site function, measure usage, and support marketing. Manage your cookie preferences anytime. Learn m",
+    "auto": "loads"
+  },
+  {
+    "proxy": "proxyium",
+    "site": "stackoverflow",
+    "url": "https://stackoverflow.com/questions",
+    "at": "2026-11-27T04:43:11.736Z",
+    "finalUrl": "https://185.16.38.230/questions?__cpo=aHR0cHM6Ly9zdGFja292ZXJmbG93LmNvbQ",
+    "snippet": "Just a moment...\nstackoverflow.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nUnable to connect to the website\n\nThis error may be caused by a problem with stackoverflow.com, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provid",
+    "auto": "fail"
+  },
+  {
+    "proxy": "proxyium",
+    "site": "leetcode",
+    "url": "https://leetcode.com/problemset/",
+    "at": "2026-11-27T04:43:57.594Z",
+    "finalUrl": "https://51.38.130.72/problemset/?__cpo=aHR0cHM6Ly9sZWV0Y29kZS5jb20",
+    "snippet": "Just a moment...\nleetcode.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nUnable to connect to the website\n\nThis error may be caused by a problem with leetcode.com, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them wit",
+    "auto": "fail"
+  },
+  {
+    "proxy": "proxyium",
+    "site": "infinitecraft",
+    "url": "https://neal.fun/infinite-craft/",
+    "at": "2026-11-27T04:44:42.534Z",
+    "finalUrl": "https://51.38.128.241/infinite-craft/?__cpo=aHR0cHM6Ly9uZWFsLmZ1bg",
+    "snippet": "Just a moment...\nneal.fun\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nUnable to connect to the website\n\nThis error may be caused by a problem with neal.fun, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them with a desc",
+    "auto": "fail"
+  },
+  {
+    "proxy": "proxyium",
+    "site": "nixoswiki",
+    "url": "https://nixos.wiki/",
+    "at": "2026-11-27T04:45:26.233Z",
+    "finalUrl": "https://195.3.220.223/?__cpo=aHR0cHM6Ly9uaXhvcy53aWtp",
+    "snippet": "Just a moment...\nnixos.wiki\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nUnable to connect to the website\n\nThis error may be caused by a problem with nixos.wiki, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them with a ",
+    "auto": "fail"
+  },
+  {
+    "proxy": "proxyium",
+    "site": "4chan",
+    "url": "https://www.4chan.org/",
+    "at": "2026-11-27T04:46:11.073Z",
+    "finalUrl": "https://185.16.38.113/?__cpo=aHR0cHM6Ly80Y2hhbi5vcmc",
+    "snippet": "Just a moment...\nChecking if the site connection is secure…\n\nUnable to connect to the website\n\nThis error may be caused by a problem with 4chan.org, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them with a description of this error and the exact website address you have encountered this error on.\n\nHow to find a website’s support details:\n\nIf you ca",
+    "auto": "fail"
+  },
+  {
+    "proxy": "proxyium",
+    "site": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Proxy_server",
+    "at": "2026-11-27T04:46:55.465Z",
+    "finalUrl": "https://51.38.134.54/wiki/Proxy_server?__cpo=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3Jn",
+    "snippet": "Proxy server - Wikipedia\nJump to content\nMain menu\nSearch\nDonate\nCreate account\nLog in\nContents hide\n(Top)\nTypes\nToggle Types subsection\nUses\nToggle Uses subsection\nImplementations of proxies\nToggle Implementations of proxies subsection\nSee also\nReferences\nExternal links\nProxy server\n57 languages\nArticle\nTalk\nRead\nEdit\nView history\nSave\nTools\nAppearance hide\nText\nSmall\nStandard\nLarge\nWidth\nStandard\nWide\nColor\nAutomatic\nLight\nDark\nFrom Wikipedia, the free encyclopedia\nFor Wikipedia's policy on editing from open proxies, see Wikipedia:Open proxies.\nFor other uses, see Proxy (disambiguation).\n\t\nT",
+    "auto": "loads"
+  },
+  {
+    "proxy": "proxyium",
+    "site": "bbc",
+    "url": "https://www.bbc.com/news",
+    "at": "2026-11-27T04:47:39.159Z",
+    "finalUrl": "https://185.16.38.230/news?__cpo=aHR0cHM6Ly93d3cuYmJjLmNvbQ",
+    "snippet": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world\nSkip to content\nRegister\nSign In\nHome\nNews\nSport\nBusiness\nTechnology\nHealth\nCulture\nArts\nTravel\nEarth\nAudio\nVideo\nLive\nUS & Canada\nUK\nAfrica\nAsia\nAustralia\nEurope\nLatin America\nMiddle East\nIn Pictures\nBBC InDepth\nBBC Verify\nUS too focused on Middle East and not pushing Russia hard enough, Zelensky tells BBC\n\nUkraine's president voices frustration with US and says it is \"strange\" Trump has described Vladimir Putin as a friend.\n\n6 hrs ago\nEurope\nZelensky questions 'strange' Trump-Putin friendship in BBC",
+    "auto": "loads"
+  },
+  {
+    "proxy": "proxyium",
+    "site": "reddit",
+    "url": "https://www.reddit.com/r/technology/",
+    "at": "2026-11-27T04:48:22.878Z",
+    "finalUrl": "https://195.3.220.223/r/technology/?__cpo=aHR0cHM6Ly93d3cucmVkZGl0LmNvbQ",
+    "snippet": "\nYou've been blocked by network security.\nTo continue, log in to your Reddit account or use your developer token\n\nIf you think you've been blocked by mistake, file a ticket below and we'll look into it.\nLog in\nFile a ticket",
+    "auto": "unclear"
+  },
+  {
+    "proxy": "proxyium",
+    "site": "youtube",
+    "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+    "at": "2026-11-27T04:49:06.549Z",
+    "finalUrl": "https://185.16.38.103/watch?v=jNQXAC9IVRw&__cpo=aHR0cHM6Ly93d3cueW91dHViZS5jb20",
+    "snippet": "Me at the zoo - YouTube\nPL\nSkip navigation\nSign in\nMe at the zoo\njawed\n6.74m subscribers\nSubscribe\n20m\n449m views  21 yr ago  SAN DIEGO ZOO\nMicroplastics are accumulating in human brains at an alarming rate\n   • Microplastics are accumulating in human br...  \n …\nmore\n\n10,642,586 Comments\nSort by\nAdd a comment…\nPinned by @jawed\n@SanDiegoZoo\n6 years ago\nWe're so honored that the first ever YouTube video was filmed here!\n4.8m\n985 replies\n@kobwmoose\n11 years ago\nFirst word on Youtube ever:\nAlright\n116k\nReply\n908 replies\n@DaquanWiltshire1\n7 years ago\nThis started it all...... bruh \n251k\nReply\n778 r",
+    "auto": "loads"
+  },
+  {
+    "proxy": "proxyium",
+    "site": "chatgpt",
+    "url": "https://chatgpt.com/",
+    "at": "2026-11-27T04:49:50.545Z",
+    "finalUrl": "https://185.16.38.113/?__cpo=aHR0cHM6Ly9jaGF0Z3B0LmNvbQ",
+    "snippet": "ChatGPT: Chat, Work, Create & Code with AI\nLog in\nSign up for free\nNew chat\nImages\nPlugins\nSee plans and pricing\nHelp\nDeep research\nSettings\nGet responses tailored to you\n\nLog in to get answers based on saved chats, plus create images and upload files.\n\nLog in\nWhere should we begin?\nWhat can I do here?\nChat with ChatGPT\n\nChatGPT is AI. By using it, you agree to our Terms & Privacy Policy. Chats may be reviewed and used to improve our AI models. Learn more\n\nWe use cookies\n\nCookies help this site work, measure usage, and support marketing. Manage preferences anytime. Learn more.\n\nReject optional",
+    "auto": "loads"
+  },
+  {
+    "proxy": "4everproxy",
+    "site": "stackoverflow",
+    "url": "https://stackoverflow.com/questions",
+    "at": "2026-11-27T04:43:11.734Z",
+    "finalUrl": "https://qc.4everproxy.com/secure/grNWHFfd9zqvOwdieCdkHPp_web_kgrPWpRnzY2Pm2hchlDesy0omA9w8UtOjxbh?forever%3Aanalytics_provenance=homepage_flow",
+    "snippet": "Just a moment...\n \t \nSecure Unmetered VPN\nBack to Homepage\n\nIssues / Requests / Support\nEmail us at proxies[at]4everproxy[dot]com\nThis site is part of the 4everproxy Network\n",
+    "auto": "fail"
+  },
+  {
+    "proxy": "4everproxy",
+    "site": "leetcode",
+    "url": "https://leetcode.com/problemset/",
+    "at": "2026-11-27T04:44:01.932Z",
+    "finalUrl": "https://qc.4everproxy.com/secure/ISEuSuCQm8cgy5Sl3kEh4Z4kI4nKvf6dXw_Oh~AnvVfSMa3ueTOp0AY9PW3I_g6R?forever%3Aanalytics_provenance=homepage_flow",
+    "snippet": "Problems - LeetCode\n \t \nProblems\nContest\nDiscuss\nInterview\nStore\nLibrary\nQuest\nExplore\nStudy Plan\nProblems\nArray\n2281\nString\n901\nHash Table\n847\nMath\n712\nDynamic Programming\n689\nSorting\n542\nGreedy\n486\nBinary Search\n357\nDepth-First Search\n351\nDatabase\n310\nBit Manipulation\n298\nMatrix\n285\nPrefix Sum\n277\nTree\n272\nTwo Pointers\n265\nBreadth-First Search\n260\nHeap (Priority Queue)\n223\nSimulation\n218\nCounting\n217\nGraph Theory\n190\nStack\n183\nBinary Tree\n181\nSliding Window\n176\nEnumeration\n165\nDesign\n136\nBacktracking\n114\nNumber Theory\n107\nUnion-Find\n99\nSegment Tree\n88\nLinked List\n82\nOrdered Set\n81\nMonotonic ",
+    "auto": "loads"
+  },
+  {
+    "proxy": "4everproxy",
+    "site": "infinitecraft",
+    "url": "https://neal.fun/infinite-craft/",
+    "at": "2026-11-27T04:44:50.192Z",
+    "finalUrl": "https://qc.4everproxy.com/direct/aHR0cHM6Ly9uZWFsLmZ1bi9pbmZpbml0ZS1jcmFmdC8_Zm9yZXZlciUzQWFuYWx5dGljc19wcm92ZW5hbmNlPWhvbWVwYWdlX2Zsb3c-+",
+    "snippet": "Infinite Craft\n \t \nItems 4\n💧 Water\n🔥 Fire\n🌬️ Wind\n🌍 Earth\n Drag elements to craft\nDiscoveries\nTime\n🛍️\nDAILY CHALLENGE\nCan you craft Black Friday?\n1,066 people completed\n Menu\nSecure Unmetered VPN\nBack to Homepage\n\nIssues / Requests / Support\nEmail us at proxies[at]4everproxy[dot]com\nThis site is part of the 4everproxy Network\n\n---\n\n\n---\nAdvertisement\n\n---\nAdvertisement\n\n---\n\n\n---\n\n\n---\n\n\n---\n\n\n---\n\n",
+    "auto": "loads"
+  },
+  {
+    "proxy": "4everproxy",
+    "site": "nixoswiki",
+    "url": "https://nixos.wiki/",
+    "at": "2026-11-27T04:45:37.739Z",
+    "finalUrl": "https://qc.4everproxy.com/secure/EftSFAjw9D4XEE8BACPp_YNCBlZyiH63y4nEXJ9CJ4I-?forever%3Aanalytics_provenance=homepage_flow",
+    "snippet": "Just a moment...\n \t \nSecure Unmetered VPN\nBack to Homepage\n\nIssues / Requests / Support\nEmail us at proxies[at]4everproxy[dot]com\nThis site is part of the 4everproxy Network\n",
+    "auto": "fail"
+  },
+  {
+    "proxy": "4everproxy",
+    "site": "4chan",
+    "url": "https://www.4chan.org/",
+    "at": "2026-11-27T04:46:24.967Z",
+    "finalUrl": "https://qc.4everproxy.com/direct/aHR0cHM6Ly80Y2hhbi5vcmcvP2ZvcmV2ZXIlM0FhbmFseXRpY3NfcHJvdmVuYW5jZT1ob21lcGFnZV9mbG93+",
+    "snippet": "Just a moment...\n \t \nChecking if the site connection is secure…\n\nUnable to connect to the website\n\nThis error may be caused by a problem with 4chan.org, which is preventing the security verification process from completing.\n\nWhat to do next:\n\nTry again later. The website may be experiencing temporary issues.\nContact the website’s administrator or support team for assistance. When you contact the website’s administrator or support team, provide them with a description of this error and the exact website address you have encountered this error on.\n\nHow to find a website’s support details:\n\nIf yo",
+    "auto": "fail"
+  },
+  {
+    "proxy": "4everproxy",
+    "site": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Proxy_server",
+    "at": "2026-11-27T04:47:12.083Z",
+    "finalUrl": "https://qc.4everproxy.com/secure/U4mt0weiC5_BBtiQ_~VQhslTK6x0LdKRhMSUGZFJBIoIPsUOv~1R2xCKd3pCnzxv?forever%3Aanalytics_provenance=homepage_flow",
+    "snippet": "Proxy server - Wikipedia\n \t \nJump to content\nMain menu\nSearch\nDonate\nCreate account\nLog in\nContents hide\n(Top)\nTypes\nToggle Types subsection\nUses\nToggle Uses subsection\nImplementations of proxies\nToggle Implementations of proxies subsection\nSee also\nReferences\nExternal links\nProxy server\n57 languages\nArticle\nTalk\nRead\nEdit\nView history\nSave\nTools\nAppearance hide\nText\nSmall\nStandard\nLarge\nWidth\nStandard\nWide\nColor\nAutomatic\nLight\nDark\nFrom Wikipedia, the free encyclopedia\nFor Wikipedia's policy on editing from open proxies, see Wikipedia:Open proxies.\nFor other uses, see Proxy (disambiguation).",
+    "auto": "loads"
+  },
+  {
+    "proxy": "4everproxy",
+    "site": "bbc",
+    "url": "https://www.bbc.com/news",
+    "at": "2026-11-27T04:47:59.024Z",
+    "finalUrl": "https://qc.4everproxy.com/secure/MJSmBXfThb5STA7RnZzZkuFAIC2fruZS_y~6q2czzgo-?forever%3Aanalytics_provenance=homepage_flow",
+    "snippet": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world\n \t \nSkip to content\nHome\nNews\nSport\nBusiness\nTechnology\nHealth\nCulture\nArts\nTravel\nEarth\nAudio\nVideo\nLive\nDocumentaries\nUS & Canada\nUK\nAfrica\nAsia\nAustralia\nEurope\nLatin America\nMiddle East\nIn Pictures\nBBC InDepth\nBBC Verify\nUS too focused on Middle East and not pushing Russia hard enough, Zelensky tells BBC\n\nUkraine's president voices frustration with US and says it is \"strange\" Trump has described Vladimir Putin as a friend.\n\n6 hrs ago\nEurope\nZelensky questions 'strange' Trump-Putin friendship in BB",
+    "auto": "loads"
+  },
+  {
+    "proxy": "4everproxy",
+    "site": "reddit",
+    "url": "https://www.reddit.com/r/technology/",
+    "at": "2026-11-27T04:48:45.895Z",
+    "finalUrl": "https://qc.4everproxy.com/secure/nQBk5yyWbsmmIwRczbiD~Uo3m9WdTZw~2d2k~W1x1E_TkMQQHdOZXu~herVFiNXF?forever%3Aanalytics_provenance=homepage_flow",
+    "snippet": "\nSelect IPLocation\n\nAuto Select\nCanada(Quebec)\nTOR(TheOnionRouter)\nUSA(NewYork)\nUSA(LasVegas)\nCanada(Vancouver)\nNetherlands\nUK(London)\nIreland\nLithuania\nItaly\nFinland\nSpain\nBelgium\nPortugal\nFrance\nGermany\nLuxembourg\nCzech Republic\nPoland\nSingapore\nAustralia\nGot Your Own Proxy Server?\n\nRemove Page Titles\nRemove Scripts\nPermanent URLs\nAllow Cookies\nEncrypt Page\nYou've been blocked by network security.\nTo continue, log in to your Reddit account or use your developer token\n\nIf you think you've been blocked by mistake, file a ticket below and we'll look into it.\nLog in\nFile a ticket",
+    "auto": "unclear"
+  },
+  {
+    "proxy": "4everproxy",
+    "site": "youtube",
+    "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+    "at": "2026-11-27T04:49:33.049Z",
+    "finalUrl": "https://qc.4everproxy.com/watch?v=jNQXAC9IVRw",
+    "snippet": "YouTube\n \t \nCA\nSkip navigation\nSign in\nSign in to confirm that you're not a bot\nThis helps protect our community\nSign in\nLearn more\nMe at the zoo\nComments\n \n \n \n \nSecure Unmetered VPN\nBack to Homepage\n\nIssues / Requests / Support\nEmail us at proxies[at]4everproxy[dot]com\nThis site is part of the 4everproxy Network\n\n---\nError 401 (Bad Request)!!1\n401. That’s an error.The server cannot process the request because it is malformed. It should not be retried. That’s all we know.\n---\nAdvertisement\n\n---\nAdvertisement\n\n---\n\n\n---\n\n\n---\n\n\n---\n\n/** Anti-fraud and anti-abuse applications only. See google.c",
+    "auto": "loads"
+  },
+  {
+    "proxy": "4everproxy",
+    "site": "chatgpt",
+    "url": "https://chatgpt.com/",
+    "at": "2026-11-27T04:50:23.738Z",
+    "finalUrl": "https://qc.4everproxy.com/secure/bUiVO~JcEz2Nw6swPSdJZorAfBVFJI1q27P_sMWXAPQ-?forever%3Aanalytics_provenance=homepage_flow",
+    "snippet": "ChatGPT: Chat, Work, Create & Code with AI\n \t \nLog in\nSign up for free\nNew chat\nImages\nShopping\nPlugins\nSee plans and pricing\nHelp\nDeep research\nSettings\nGet responses tailored to you\n\nLog in to get answers based on saved chats, plus create images and upload files.\n\nLog in\nWhere should we begin?\nWhat can you do?\nChat with ChatGPT\n\nChatGPT is AI. By using it, you agree to our Terms & Privacy Policy. Don’t share sensitive info. Chats may be reviewed and used to improve our AI models. Learn more\n\nWe use cookies\n\nCookies help this site function, measure usage, and support marketing. Manage your co",
+    "auto": "loads"
+  },
+  {
+    "proxy": "proxysite",
+    "site": "stackoverflow",
+    "url": "https://stackoverflow.com/questions",
+    "at": "2026-11-27T04:43:11.738Z",
+    "finalUrl": "https://www.proxysite.com/",
+    "snippet": "ProxySite.com - Free Web Proxy Site\nYouTube\nFacebook\nFeedback\nSettings\nMyProxySite\nFREE WEB PROXY Protect your online  privacy now\n \nPROTECT YOUR  Privacy\n\nRoute web pages through ProxySite.com to keep others from checking on you and monitoring your web use.Compare Broadband\n\n \nMORE SPEED, MORE  security\n\nView web pages fast through our gigabit network, and keep your surfing safe with Secure Socket Layer (SSL) encryption.\n\n \nGLOBAL ACCESS\n\nGet connected from anywhere, to anywhere. ProxySite.com keeps people connected and makes information accessible worldwide.\n\nDiscover more\nWeb Proxy Service\n",
+    "auto": "fail"
+  },
+  {
+    "proxy": "proxysite",
+    "site": "leetcode",
+    "url": "https://leetcode.com/problemset/",
+    "at": "2026-11-27T04:43:58.556Z",
+    "finalUrl": "https://www.proxysite.com/",
+    "snippet": "ProxySite.com - Free Web Proxy Site\nYouTube\nFacebook\nFeedback\nSettings\nMyProxySite\nFREE WEB PROXY Protect your online  privacy now\n \nPROTECT YOUR  Privacy\n\nRoute web pages through ProxySite.com to keep others from checking on you and monitoring your web use.Compare Broadband\n\n \nMORE SPEED, MORE  security\n\nView web pages fast through our gigabit network, and keep your surfing safe with Secure Socket Layer (SSL) encryption.\n\n \nGLOBAL ACCESS\n\nGet connected from anywhere, to anywhere. ProxySite.com keeps people connected and makes information accessible worldwide.\n\nDiscover more\nWeb Proxy Service\n",
+    "auto": "fail"
+  },
+  {
+    "proxy": "proxysite",
+    "site": "infinitecraft",
+    "url": "https://neal.fun/infinite-craft/",
+    "at": "2026-11-27T04:44:44.570Z",
+    "finalUrl": "https://www.proxysite.com/",
+    "snippet": "ProxySite.com - Free Web Proxy Site\nYouTube\nFacebook\nFeedback\nSettings\nMyProxySite\nFREE WEB PROXY Protect your online  privacy now\n \nPROTECT YOUR  Privacy\n\nRoute web pages through ProxySite.com to keep others from checking on you and monitoring your web use.Compare Broadband\n\n \nMORE SPEED, MORE  security\n\nView web pages fast through our gigabit network, and keep your surfing safe with Secure Socket Layer (SSL) encryption.\n\n \nGLOBAL ACCESS\n\nGet connected from anywhere, to anywhere. ProxySite.com keeps people connected and makes information accessible worldwide.\n\nDiscover more\nWeb Proxy Service\n",
+    "auto": "fail"
+  },
+  {
+    "proxy": "proxysite",
+    "site": "nixoswiki",
+    "url": "https://nixos.wiki/",
+    "at": "2026-11-27T04:45:30.568Z",
+    "finalUrl": "https://www.proxysite.com/",
+    "snippet": "ProxySite.com - Free Web Proxy Site\nYouTube\nFacebook\nFeedback\nSettings\nMyProxySite\nFREE WEB PROXY Protect your online  privacy now\n \nPROTECT YOUR  Privacy\n\nRoute web pages through ProxySite.com to keep others from checking on you and monitoring your web use.Compare Broadband\n\n \nMORE SPEED, MORE  security\n\nView web pages fast through our gigabit network, and keep your surfing safe with Secure Socket Layer (SSL) encryption.\n\n \nGLOBAL ACCESS\n\nGet connected from anywhere, to anywhere. ProxySite.com keeps people connected and makes information accessible worldwide.\n\nDiscover more\nWeb Proxy Service\n",
+    "auto": "fail"
+  },
+  {
+    "proxy": "proxysite",
+    "site": "4chan",
+    "url": "https://www.4chan.org/",
+    "at": "2026-11-27T04:46:16.555Z",
+    "finalUrl": "https://www.proxysite.com/",
+    "snippet": "ProxySite.com - Free Web Proxy Site\nYouTube\nFacebook\nFeedback\nSettings\nMyProxySite\nFREE WEB PROXY Protect your online  privacy now\n \nPROTECT YOUR  Privacy\n\nRoute web pages through ProxySite.com to keep others from checking on you and monitoring your web use.Compare Broadband\n\n \nMORE SPEED, MORE  security\n\nView web pages fast through our gigabit network, and keep your surfing safe with Secure Socket Layer (SSL) encryption.\n\n \nGLOBAL ACCESS\n\nGet connected from anywhere, to anywhere. ProxySite.com keeps people connected and makes information accessible worldwide.\n\nDiscover more\nWeb Proxy Service\n",
+    "auto": "fail"
+  },
+  {
+    "proxy": "proxysite",
+    "site": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Proxy_server",
+    "at": "2026-11-27T04:47:06.558Z",
+    "finalUrl": "https://eu7.proxysite.com/process.php?d=Lq1TPmwNt8MccoQ8dsDZGRRCMeBjiey8wzR%2FeV%2BS9OuVBv7BS2Q%3D&b=1&f=norefer",
+    "snippet": "Proxy server - Wikipedia\nURL:  \n\n Allow Cookies  Remove Scripts  Remove Objects\n\nHide\nProblem?\nJump to content\nMain menu\nSearch\nDonate\nCreate account\nLog in\nContents hide\n(Top)\nTypes\nToggle Types subsection\nUses\nToggle Uses subsection\nImplementations of proxies\nToggle Implementations of proxies subsection\nSee also\nReferences\nExternal links\nProxy server\n57 languages\nArticle\nTalk\nRead\nEdit\nView history\nSave\nTools\nAppearance hide\nText\nSmall\nStandard\nLarge\nWidth\nStandard\nWide\nColor\nAutomatic\nLight\nDark\nFrom Wikipedia, the free encyclopedia\nFor Wikipedia's policy on editing from open proxies, see W",
+    "auto": "loads"
+  },
+  {
+    "proxy": "proxysite",
+    "site": "bbc",
+    "url": "https://www.bbc.com/news",
+    "at": "2026-11-27T04:47:53.107Z",
+    "finalUrl": "https://us10.proxysite.com/process.php?d=Lq1TPn4U7poXe45icMvdV1RINPQ%3D&b=1&f=norefer",
+    "snippet": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world\nURL:  \n\n Allow Cookies  Remove Scripts  Remove Objects\n\nHide\nProblem?\nSkip to content\nHome\nNews\nSport\nBusiness\nTechnology\nHealth\nCulture\nArts\nTravel\nEarth\nAudio\nVideo\nLive\nDocumentaries\nUS & Canada\nUK\nAfrica\nAsia\nAustralia\nEurope\nLatin America\nMiddle East\nIn Pictures\nBBC InDepth\nBBC Verify\nUS too focused on Middle East and not pushing Russia hard enough, Zelensky tells BBC\n\nUkraine's president voices frustration with US and says it is \"strange\" Trump has described Vladimir Putin as a friend.\n\n6 hrs ag",
+    "auto": "loads"
+  },
+  {
+    "proxy": "proxysite",
+    "site": "reddit",
+    "url": "https://www.reddit.com/r/technology/",
+    "at": "2026-11-27T04:48:38.764Z",
+    "finalUrl": "https://www.proxysite.com/",
+    "snippet": "ProxySite.com - Free Web Proxy Site\nYouTube\nFacebook\nFeedback\nSettings\nMyProxySite\nFREE WEB PROXY Protect your online  privacy now\n \nPROTECT YOUR  Privacy\n\nRoute web pages through ProxySite.com to keep others from checking on you and monitoring your web use.Compare Broadband\n\n \nMORE SPEED, MORE  security\n\nView web pages fast through our gigabit network, and keep your surfing safe with Secure Socket Layer (SSL) encryption.\n\n \nGLOBAL ACCESS\n\nGet connected from anywhere, to anywhere. ProxySite.com keeps people connected and makes information accessible worldwide.\n\nDiscover more\nWeb Proxy Service\n",
+    "auto": "fail"
+  },
+  {
+    "proxy": "proxysite",
+    "site": "youtube",
+    "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+    "at": "2026-11-27T04:49:24.545Z",
+    "finalUrl": "https://eu18.proxysite.com/process.php?d=Lq1TPn4U7poMdpg4ZsbVVllCLqg7n%2FG0wiRZNlqk3OynILX%2BeESE&b=1&f=norefer",
+    "snippet": "YouTube\nURL:  \n\nHide\nProblem?\nSearch\nContent Unavailable\n\nWe're unable to display this video through our service at this time.\n\nWhy am I seeing this?\n\nYouTube content requires special handling to work with our service. We're working on adding support for this page type.\n\nError\n\nSign in to confirm you’re not a bot\n---\n\n",
+    "auto": "unclear"
+  },
+  {
+    "proxy": "proxysite",
+    "site": "chatgpt",
+    "url": "https://chatgpt.com/",
+    "at": "2026-11-27T04:50:11.760Z",
+    "finalUrl": "https://eu16.proxysite.com/process.php?d=Lq1TPmoL%2BMASaZlicMvdVw%3D%3D&b=1&f=norefer",
+    "snippet": "ChatGPT: Chat, Work, Create & Code with AI\nURL:  \n\n Allow Cookies  Remove Scripts  Remove Objects\n\nHide\nProblem?\nLog in\nSign up for free\nNew chat\nImages\nPlugins\nSee plans and pricing\nHelp\nDeep research\nSettings\nGet responses tailored to you\n\nLog in to get answers based on saved chats, plus create images and upload files.\n\nLog in\nWhere should we begin?\nWhat can ChatGPT do?\nChat with ChatGPT\n\nChatGPT is AI. By using it, you agree to our Terms & Privacy Policy. Chats may be reviewed and used to improve our AI models. Learn more\n\nWe use cookies\n\nCookies help this site function, measure usage, and ",
+    "auto": "loads"
+  },
+  {
+    "proxy": "hideme",
+    "site": "stackoverflow",
+    "url": "https://stackoverflow.com/questions",
+    "at": "2026-11-27T04:43:12.085Z",
+    "finalUrl": "https://nl.hideproxy.me/go.php?u=mmGjkGts6JwlhPQnlNdOpzdgOj9W9oLcKGxHGWXpTw%3D%3D&b=0&f=norefer",
+    "snippet": "The Fastest Free Proxy | hide.me\nAnonymous View by\nGo\nDownload Free VPN\nDownload hide.me VPN\nSecure all your devices\nNo signup required\nNo Speed limits\nGet Free VPN\nShow/hide\nOops!\nSomething is wrong\n\nThe requested resource could not be loaded because the server returned an error:\n  403 Forbidden (?).\n\nMeanwhile, why don't check out our free VPN? Click here to learn the differences between a VPN and a proxy.",
+    "auto": "fail"
+  },
+  {
+    "proxy": "hideme",
+    "site": "leetcode",
+    "url": "https://leetcode.com/problemset/",
+    "at": "2026-11-27T04:43:58.465Z",
+    "finalUrl": "https://nl.hideproxy.me/go.php?u=WsTRRah4pGjUCwPnl6gFDEfiKGQqzqLo6wazpw%3D%3D&b=0&f=norefer",
+    "snippet": "The Fastest Free Proxy | hide.me\nAnonymous View by\nGo\nDownload Free VPN\nDownload hide.me VPN\nSecure all your devices\nNo signup required\nNo Speed limits\nGet Free VPN\nShow/hide\nOops!\nSomething is wrong\n\nThe requested resource could not be loaded because the server returned an error:\n  403 Forbidden (?).\n\nMeanwhile, why don't check out our free VPN? Click here to learn the differences between a VPN and a proxy.",
+    "auto": "fail"
+  },
+  {
+    "proxy": "hideme",
+    "site": "infinitecraft",
+    "url": "https://neal.fun/infinite-craft/",
+    "at": "2026-11-27T04:44:43.353Z",
+    "finalUrl": "https://nl.hideproxy.me/go.php?u=wlW%2Fbn4cfIh3JFRcUFxJ1UPZRZnyBL14htK51Q%3D%3D&b=0&f=norefer",
+    "snippet": "The Fastest Free Proxy | hide.me\nAnonymous View by\nGo\nDownload Free VPN\nDownload hide.me VPN\nSecure all your devices\nNo signup required\nNo Speed limits\nGet Free VPN\nShow/hide\nOops!\nSomething is wrong\n\nThe requested resource could not be loaded because the server returned an error:\n  403 Forbidden (?).\n\nMeanwhile, why don't check out our free VPN? Click here to learn the differences between a VPN and a proxy.",
+    "auto": "fail"
+  },
+  {
+    "proxy": "hideme",
+    "site": "nixoswiki",
+    "url": "https://nixos.wiki/",
+    "at": "2026-11-27T04:45:28.561Z",
+    "finalUrl": "https://nl.hideproxy.me/go.php?u=oNor%2FdfO9%2BDTijPCFzWO&b=0&f=norefer",
+    "snippet": "The Fastest Free Proxy | hide.me\nAnonymous View by\nGo\nDownload Free VPN\nDownload hide.me VPN\nSecure all your devices\nNo signup required\nNo Speed limits\nGet Free VPN\nShow/hide\nOops!\nSomething is wrong\n\nThe requested resource could not be loaded because the server returned an error:\n  403 Forbidden (?).\n\nMeanwhile, why don't check out our free VPN? Click here to learn the differences between a VPN and a proxy.",
+    "auto": "fail"
+  },
+  {
+    "proxy": "hideme",
+    "site": "4chan",
+    "url": "https://www.4chan.org/",
+    "at": "2026-11-27T04:46:14.090Z",
+    "finalUrl": "https://nl.hideproxy.me/go.php?u=PAy3L8YZPfuBhtcXmNk%3D&b=0",
+    "snippet": "The Fastest Free Proxy | hide.me\nAnonymous View by\nGo\nDownload Free VPN\nDownload hide.me VPN\nSecure all your devices\nNo signup required\nNo Speed limits\nGet Free VPN\nShow/hide\nOops!\nSomething is wrong\n\nThe requested resource could not be loaded because the server returned an error:\n  403 Forbidden (?).\n\nMeanwhile, why don't check out our free VPN? Click here to learn the differences between a VPN and a proxy.",
+    "auto": "fail"
+  },
+  {
+    "proxy": "hideme",
+    "site": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Proxy_server",
+    "at": "2026-11-27T04:47:01.101Z",
+    "finalUrl": "https://nl.hideproxy.me/go.php?u=cOCWkEVJdm4HJYZHBpiVkBYFiqP6Yv0lbTubD7PppCyCOkLRz%2F4%3D&b=0&f=norefer",
+    "snippet": "Proxy server - Wikipedia\nAnonymous View by\nGo\nDownload Free VPN\nDownload hide.me VPN\nSecure all your devices\nNo signup required\nNo Speed limits\nGet Free VPN\nShow/hide\nJump to content\nMain menu\nSearch\nDonate\nCreate account\nLog in\nContents hide\n(Top)\nTypes\nToggle Types subsection\nUses\nToggle Uses subsection\nImplementations of proxies\nToggle Implementations of proxies subsection\nSee also\nReferences\nExternal links\nProxy server\n57 languages\nArticle\nTalk\nRead\nEdit\nView history\nSave\nTools\nAppearance hide\nText\nSmall\nStandard\nLarge\nWidth\nStandard\nWide\nColor\nAutomatic\nLight\nDark\nFrom Wikipedia, the free",
+    "auto": "loads"
+  },
+  {
+    "proxy": "hideme",
+    "site": "bbc",
+    "url": "https://www.bbc.com/news",
+    "at": "2026-11-27T04:47:46.461Z",
+    "finalUrl": "https://nl.hideproxy.me/go.php?u=EtF6dd%2FAegYqGNI7H3I70%2BmZqLM%3D&b=0&f=norefer",
+    "snippet": "Site not supported | hide.me Proxy\nAnonymous View by\nGo\nThis site can't be proxied\n\nwww.bbc.com\n\nThis website uses client-side rendering that is incompatible with our web proxy. Try visiting it directly or use a VPN instead.",
+    "auto": "unclear"
+  },
+  {
+    "proxy": "hideme",
+    "site": "reddit",
+    "url": "https://www.reddit.com/r/technology/",
+    "at": "2026-11-27T04:48:31.440Z",
+    "finalUrl": "https://nl.hideproxy.me/go.php?u=sVGdEf0mjbxayJX6HKmNrwN6r%2Bk485HmfBgNytEHRxA%3D&b=0&f=norefer",
+    "snippet": "The Fastest Free Proxy | hide.me\nAnonymous View by\nGo\nDownload Free VPN\nDownload hide.me VPN\nSecure all your devices\nNo signup required\nNo Speed limits\nGet Free VPN\nShow/hide\nOops!\nSomething is wrong\n\nThe requested resource could not be loaded because the server returned an error:\n  403 Blocked (?).\n\nMeanwhile, why don't check out our free VPN? Click here to learn the differences between a VPN and a proxy.",
+    "auto": "fail"
+  },
+  {
+    "proxy": "hideme",
+    "site": "youtube",
+    "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+    "at": "2026-11-27T04:49:16.211Z",
+    "finalUrl": "https://nl.hideproxy.me/go.php?u=XGgVvaQYex7YCoBoUW4l%2Faw1e%2FEikKJY7VwffG4sO9dt2EOLb68a&b=0&f=norefer",
+    "snippet": "Site not supported | hide.me Proxy\nAnonymous View by\nGo\nThis site can't be proxied\n\nwww.youtube.com\n\nThis website uses client-side rendering that is incompatible with our web proxy. Try visiting it directly or use a VPN instead.",
+    "auto": "unclear"
+  },
+  {
+    "proxy": "hideme",
+    "site": "chatgpt",
+    "url": "https://chatgpt.com/",
+    "at": "2026-11-27T04:50:00.600Z",
+    "finalUrl": "https://nl.hideproxy.me/go.php?u=cgtBFyJKxs5xabj37N4I%2BQ%3D%3D&b=0&f=norefer",
+    "snippet": "ChatGPT: Chat, Work, Create & Code with AI\nAnonymous View by\nGo\nDownload Free VPN\nDownload hide.me VPN\nSecure all your devices\nNo signup required\nNo Speed limits\nGet Free VPN\nShow/hide\nLog in\nSign up for free\nNew chat\nImages\nPlugins\nSee plans and pricing\nHelp\nDeep research\nSettings\nGet responses tailored to you\n\nLog in to get answers based on saved chats, plus create images and upload files.\n\nLog in\nWhere should we begin?\nWhat can ChatGPT do?\nChat with ChatGPT\n\nChatGPT is AI. By using it, you agree to our Terms & Privacy Policy. Chats may be reviewed and used to improve our AI models. Learn mo",
+    "auto": "loads"
+  }
+]
