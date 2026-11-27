@@ -3,6 +3,7 @@
 //
 // Usage: node run.mjs [proxy ...]        (default: all proxies)
 // Output: results/<YYYY-MM>/<proxy>-<site>.png and results/<YYYY-MM>/raw.json
+//         (OUT_DIR=results/<name> to write a dated re-run elsewhere)
 //
 // Verdicts in raw.json are a first pass from page text only. Every row is
 // checked by a person against its screenshot before the README table is
@@ -16,7 +17,7 @@ const { chromium } = require(process.env.PATCHRIGHT || 'patchright');
 
 const WAIT_MS = Number(process.env.WAIT_MS || 40000);
 const month = new Date().toISOString().slice(0, 7);
-const outDir = path.join('results', month);
+const outDir = process.env.OUT_DIR || path.join('results', month);
 fs.mkdirSync(outDir, { recursive: true });
 
 // `expect`: text that appears on the real page once it has loaded.
