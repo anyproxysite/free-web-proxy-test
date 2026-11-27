@@ -18,7 +18,7 @@ Run by [AnyProxy](https://anyproxy.site). AnyProxy is one of the proxies tested,
 
 ✓ the real page loaded · ◐ partly loaded · ✗ did not load. "Loaded" counts ✓ only.
 
-1. AnyProxy picked its Singapore region (nearest to the test machine). Stack Overflow was still on AnyProxy's loading screen at the 40-second mark; Stack Exchange blocks that server. Recorded as a miss.
+1. AnyProxy picked its Singapore region (nearest to the test machine). Stack Exchange blocks that server's own address, so AnyProxy has to take another route, and Stack Overflow was still on AnyProxy's loading screen at the 40-second mark. Recorded as a miss. **Update 27 Nov:** re-checked through Singapore, it loaded within 20 seconds ([screenshot](https://anyproxy.site/test/2026-11/anyproxy-stackoverflow-recheck-2026-11-27.webp)); the table stays as measured on 26 Nov.
 2. YouTube page loaded but the video did not play (black player or consent dialog).
 3. Page frame loaded; the main content (problem list / game items) stayed empty.
 
