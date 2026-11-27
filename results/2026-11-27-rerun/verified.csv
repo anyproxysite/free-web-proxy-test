@@ -1,0 +1,8 @@
+proxy,stackoverflow,leetcode,infinitecraft,nixoswiki,4chan,wikipedia,bbc,reddit,youtube,chatgpt,notes
+anyproxy,loads,loads,loads,loads,loads,loads,loads,loads,loads,loads,Default region from the test Mac was Singapore. All 10 loaded; Stack Overflow loaded within the 40 s wait.
+croxyproxy,fail,fail,fail,fail,fail,loads,loads,fail,partial,loads,"Cloudflare sites: 'Performing security verification' then 'Unable to connect'. Reddit: 'You've been blocked by network security'. YouTube: page loads, player black."
+blockaway,fail,fail,fail,fail,fail,loads,loads,fail,partial,loads,Same results as CroxyProxy (same engine).
+proxyium,fail,fail,fail,fail,fail,loads,loads,fail,partial,loads,Same results as CroxyProxy (same engine). YouTube: page behind consent dialog.
+4everproxy,fail,partial,partial,fail,fail,loads,loads,fail,fail,loads,"LeetCode and Infinite Craft: page shell loads, main content empty. NixOS Wiki and Stack Overflow: blank 4everproxy error page. 4chan: Cloudflare check. YouTube: 'Sign in to confirm you're not a bot'."
+proxysite,fail,fail,fail,fail,fail,loads,loads,fail,fail,loads,Six sites bounced back to the ProxySite homepage. YouTube: 'Content Unavailable'.
+hideme,fail,fail,fail,fail,fail,loads,fail,fail,fail,loads,Most sites: '403 Forbidden'. BBC and YouTube: 'This site can't be proxied'.
